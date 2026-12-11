@@ -45,7 +45,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "My smart mirror is in charge of my mornings now and every day it grades my face out of ten, and this morning it gave me a four for tired eyes and told me to go and splash cold water on my face and come back and try again.";
+  "The smart mirror runs my mornings now: it grades my face, circles my tired eyes in red, and won't show me my reflection until I splash on cold water and try again.";
 
 function assertEntry(text: string): void {
   if (text.length < 1 || text.length > 240 || text.trim().length === 0) {
